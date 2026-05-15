@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+pymongo
+motor
+pydantic
+requests
+beautifulsoup4
+lxml
+vaderSentiment
+python-dotenv
